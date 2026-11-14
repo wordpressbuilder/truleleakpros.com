@@ -1,4 +1,4 @@
-# TrueLeak Pros - Static Website
+# TrueLeakPro - Static Website
 
 Generated on: 2026-11-11 14:49:23
 
@@ -30,7 +30,7 @@ Generated on: 2026-11-11 14:49:23
 - sitemap.xml
 
 ## Business Information
-- Name: TrueLeak Pros
+- Name: TrueLeakPro
 - Industry: Leak Detection
 - Location: Texas, USA
 - Phone: +18776820374

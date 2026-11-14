@@ -1,11 +1,11 @@
-// Main JavaScript for TrueLeak Pros
+// Main JavaScript for TrueLeakPro
 // Generated: 2026-11-11 13:35:10
 // PERMANENTLY FIXED: Form redirects to WhatsApp without page refresh
 // PERMANENTLY FIXED: FAQ toggles working perfectly
 
 // Business Configuration
 const siteConfig = {
-    name: "TrueLeak Pros",
+    name: "TrueLeakPro",
     phone: "+18776820374",
     whatsapp: "",
     email: "info@trueleakpros.com",
