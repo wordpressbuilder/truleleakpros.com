@@ -1,0 +1,907 @@
+{
+  "business": {
+    "name": "Arizona Home Service Pros",
+    "niche": "HVAC services - AC repair, furnace repair, heating and cooling for homes and businesses. Local technicians.",
+    "location": "Tucson, Arizona, United States"
+  },
+  "language": "",
+  "city": "Tucson",
+  "state": "",
+  "research": {
+    "members_checked": 246,
+    "plan_kind": "mode2_site",
+    "min_volume": 10,
+    "volume_source": "Google Ads Planner (live)",
+    "keyword_source": "planner",
+    "note": "Google Keyword Planner reports no value between 1 and 9 — its lowest bucket is 10. Units below the floor were measured and found without demand; building pages for them would be doorway content. Unmeasured units were not built either — a page needs its own measured volume. Dropped below-floor and unmeasured items, plus unmeasured members of kept clusters, are recorded as supporting_keywords[] on their category, for the parent page's content — never as standalone pages.",
+    "pages_kept": 4,
+    "pages_dropped": 36,
+    "already_built": 0,
+    "coverage": {
+      "checked": 246,
+      "covered": 244,
+      "nowhere": [],
+      "excluded": [
+        {
+          "item": "emergency ac repair",
+          "group": null,
+          "reason": "no_category — no parent page exists for this item by taxonomy; recorded in dropped[], never a supporting keyword (pinned rule)"
+        },
+        {
+          "item": "commercial hvac repair",
+          "group": null,
+          "reason": "no_category — no parent page exists for this item by taxonomy; recorded in dropped[], never a supporting keyword (pinned rule)"
+        }
+      ],
+      "duplicates": []
+    }
+  },
+  "mode2_site_plan": {
+    "plan_kind": "mode2_site",
+    "city": "Tucson",
+    "service": "HVAC",
+    "hub": {
+      "page_type": "main",
+      "city": "Tucson",
+      "service": "HVAC",
+      "url": "/tucson-hvac/",
+      "primary_keyword": "hvac tucson",
+      "keywords": [],
+      "total_volume": 2330,
+      "questions": [],
+      "entities_to_mention": [],
+      "parent_category": null,
+      "supporting_keywords": [
+        "cooling system repair",
+        "cooling system replacement",
+        "cooling system installation",
+        "commercial hvac (rooftop units, chillers)",
+        "commercial hvac maintenance plan",
+        "commercial rooftop unit repair",
+        "thermostat replacement service near me",
+        "who replaces old thermostats",
+        "replace manual thermostat with programmable",
+        "thermostat installation cost",
+        "thermostat replacement Tucson",
+        "smart thermostat installer near me",
+        "professional smart thermostat installation",
+        "who installs wifi thermostats",
+        "smart thermostat installation service",
+        "smart thermostat installation cost",
+        "nest thermostat installation near me",
+        "professional nest thermostat installer",
+        "who can install my nest thermostat",
+        "nest thermostat wiring service",
+        "nest thermostat installation cost",
+        "ecobee thermostat installation near me",
+        "ecobee installer for existing furnace",
+        "who installs ecobee thermostats",
+        "ecobee thermostat wiring help professional",
+        "ecobee installation service cost",
+        "honeywell thermostat replacement near me",
+        "honeywell thermostat installer",
+        "replace old honeywell thermostat service",
+        "honeywell thermostat not working technician",
+        "honeywell wifi thermostat installation help",
+        "thermostat c wire installation service",
+        "smart thermostat no c wire installer",
+        "thermostat wiring repair near me",
+        "hvac technician to wire thermostat",
+        "new thermostat wiring needed",
+        "thermostat screen blank hvac repair",
+        "thermostat has no power technician",
+        "blank thermostat display service near me",
+        "thermostat screen went black no heat",
+        "thermostat not turning on repair",
+        "thermostat says heat on but furnace not running",
+        "new thermostat furnace not turning on",
+        "thermostat not calling for heat repair",
+        "hvac technician thermostat heat issue",
+        "thermostat repair no heat near me",
+        "thermostat says cool on but ac not running",
+        "new thermostat ac wont turn on",
+        "thermostat not controlling air conditioner",
+        "hvac thermostat cooling problem service",
+        "thermostat repair ac not starting",
+        "thermostat reading wrong temperature repair",
+        "thermostat temperature inaccurate technician",
+        "thermostat says warmer than room",
+        "thermostat calibration service near me",
+        "thermostat not reaching set temperature",
+        "wifi thermostat replacement installer",
+        "smart thermostat offline hvac technician",
+        "wifi thermostat stopped controlling heat",
+        "thermostat wifi installation help",
+        "professional wifi thermostat setup",
+        "programmable thermostat installation service",
+        "replace manual thermostat with digital",
+        "programmable thermostat installer near me",
+        "thermostat schedule setup technician",
+        "digital thermostat replacement cost",
+        "can a technician check thermostat compatibility",
+        "smart thermostat compatible with old furnace installer",
+        "thermostat compatibility inspection",
+        "which thermostat will work with my furnace service",
+        "installer to choose compatible thermostat",
+        "thermostat installed now no heat",
+        "ac stopped working after thermostat replacement",
+        "technician to fix thermostat installation",
+        "new thermostat not working professional help",
+        "thermostat wiring correction service",
+        "thermostat calibration service",
+        "can my thermostat be calibrated technician",
+        "thermostat calibration or replacement",
+        "hvac technician temperature control problem",
+        "thermostat adjustment service near me",
+        "furnace not igniting repair near me",
+        "furnace tries to start but wont light",
+        "furnace igniter replacement service",
+        "flame sensor repair furnace technician",
+        "furnace pilot light keeps going out service",
+        "furnace turns on and off every few minutes",
+        "furnace keeps stopping before warm",
+        "short cycling furnace technician near me",
+        "heating system repeated starts repair",
+        "furnace blower motor repair near me",
+        "furnace running no air blowing",
+        "furnace blower motor replacement cost",
+        "noisy furnace fan repair",
+        "furnace fan wont start service",
+        "furnace replacement contractor near me",
+        "replace old furnace installation",
+        "furnace repair or replace consultation",
+        "new furnace installation cost",
+        "furnace tune up near me",
+        "furnace cleaning service",
+        "heating maintenance appointment",
+        "furnace inspection before winter",
+        "professional furnace maintenance cost",
+        "ac blowing warm air repair near me",
+        "central air running but house hot",
+        "air conditioner not cooling service",
+        "ac suddenly stopped cooling technician",
+        "central ac warm air repair cost",
+        "frozen ac coil repair",
+        "air conditioner keeps freezing up",
+        "ice on ac line technician",
+        "central air frozen repair near me",
+        "ac freezes then stops cooling",
+        "ac leaking water inside repair",
+        "water under air conditioner service",
+        "central ac dripping water technician",
+        "ac condensate leak repair near me",
+        "air conditioner leaking onto floor",
+        "ac capacitor replacement service",
+        "air conditioner humming not starting",
+        "ac wont start technician near me",
+        "central ac capacitor repair cost",
+        "outside ac unit not turning on",
+        "ac refrigerant leak repair near me",
+        "air conditioner keeps losing refrigerant",
+        "central ac leak detection service",
+        "ac recharge and leak repair",
+        "air conditioner low refrigerant technician",
+        "ac condenser cleaning service",
+        "outdoor air conditioner cleaning near me",
+        "professional condenser coil cleaning",
+        "central ac maintenance cleaning",
+        "ac unit dirty outside service",
+        "central ac replacement contractor",
+        "new central air installation cost",
+        "replace old air conditioner near me",
+        "ac repair versus replacement consultation",
+        "central air conditioning replacement service",
+        "commercial rooftop hvac repair",
+        "rooftop ac unit not cooling service",
+        "commercial rtu repair near me",
+        "rooftop furnace repair contractor",
+        "commercial hvac maintenance service"
+      ],
+      "note": "service-city main page — build it NEW at this URL; it links to the service pages below, to the sibling mini-sites in areas[], and to linkable existing pages only. It does NOT replace or edit any existing page, and no /areas/ URL is generated or linked."
+    },
+    "title": "HVAC Services in Tucson | Arizona Home Service Pros",
+    "meta_description": "AC Repair, Furnace Repair & Heat Pump Repair in Tucson. Arizona Home Service Pros.",
+    "h1": "HVAC Services in Tucson",
+    "categories": [
+      {
+        "name": "AC",
+        "slug": "ac",
+        "url": "/tucson-hvac/ac/",
+        "total_volume": 2200,
+        "category_page": false,
+        "child_count": 1,
+        "anchored_on": "ac-repair",
+        "supporting_keywords": [],
+        "title": "AC Repair, AC Installation & AC Maintenance in Tucson",
+        "meta_description": "AC Repair, AC Installation & AC Maintenance in Tucson. Arizona Home Service Pros.",
+        "h1": "AC Repair, AC Installation & AC Maintenance in Tucson"
+      },
+      {
+        "name": "Furnace",
+        "slug": "furnace",
+        "url": "/tucson-hvac/furnace/",
+        "total_volume": 110,
+        "category_page": false,
+        "child_count": 1,
+        "anchored_on": "furnace-repair",
+        "supporting_keywords": [],
+        "title": "Furnace Repair, Furnace Replacement & Furnace Installation in Tucson",
+        "meta_description": "Furnace Repair, Furnace Replacement & Furnace Installation in Tucson. Arizona Home Service Pros.",
+        "h1": "Furnace Repair, Furnace Replacement & Furnace Installation in Tucson"
+      },
+      {
+        "name": "Heat Pump",
+        "slug": "heat-pump",
+        "url": "/tucson-hvac/heat-pump/",
+        "total_volume": 10,
+        "category_page": false,
+        "child_count": 1,
+        "anchored_on": "heat-pump-repair",
+        "supporting_keywords": [],
+        "title": "Heat Pump Repair in Tucson",
+        "meta_description": "Heat Pump Repair in Tucson. Arizona Home Service Pros.",
+        "h1": "Heat Pump Repair in Tucson"
+      },
+      {
+        "name": "Thermostat",
+        "slug": "thermostat",
+        "url": "/tucson-hvac/thermostat/",
+        "total_volume": 10,
+        "category_page": false,
+        "child_count": 1,
+        "anchored_on": "thermostat-repair",
+        "supporting_keywords": [],
+        "title": "Thermostat Repair in Tucson",
+        "meta_description": "Thermostat Repair in Tucson. Arizona Home Service Pros.",
+        "h1": "Thermostat Repair in Tucson"
+      }
+    ],
+    "pages": [
+      {
+        "slug": "ac-repair",
+        "url": "/tucson-hvac/ac-repair/",
+        "primary_keyword": "ac repair tucson",
+        "keywords": [
+          {
+            "keyword": "ac repair tucson",
+            "volume": 1300,
+            "kd": 0,
+            "cpc_low": 0.0,
+            "cpc_high": 0.0,
+            "funnel": "BOFU",
+            "intent": "transactional",
+            "trend": "UNKNOWN",
+            "peak_months": "",
+            "ai_overview_prone": false,
+            "flags": [
+              "local"
+            ],
+            "source": "planner"
+          },
+          {
+            "keyword": "ac installation tucson",
+            "volume": 390,
+            "kd": 0,
+            "cpc_low": 0.0,
+            "cpc_high": 0.0,
+            "funnel": "BOFU",
+            "intent": "transactional",
+            "trend": "UNKNOWN",
+            "peak_months": "",
+            "ai_overview_prone": false,
+            "flags": [
+              "local"
+            ],
+            "source": "planner"
+          },
+          {
+            "keyword": "ac maintenance tucson",
+            "volume": 50,
+            "kd": 0,
+            "cpc_low": 0.0,
+            "cpc_high": 0.0,
+            "funnel": "BOFU",
+            "intent": "transactional",
+            "trend": "UNKNOWN",
+            "peak_months": "",
+            "ai_overview_prone": false,
+            "flags": [
+              "local"
+            ],
+            "source": "planner"
+          },
+          {
+            "keyword": "air conditioner replacement tucson",
+            "volume": 50,
+            "kd": 0,
+            "cpc_low": 0.0,
+            "cpc_high": 0.0,
+            "funnel": "BOFU",
+            "intent": "transactional",
+            "trend": "UNKNOWN",
+            "peak_months": "",
+            "ai_overview_prone": false,
+            "flags": [
+              "local"
+            ],
+            "source": "planner"
+          },
+          {
+            "keyword": "air conditioner cleaning tucson",
+            "volume": 10,
+            "kd": 0,
+            "cpc_low": 0.0,
+            "cpc_high": 0.0,
+            "funnel": "BOFU",
+            "intent": "transactional",
+            "trend": "UNKNOWN",
+            "peak_months": "",
+            "ai_overview_prone": false,
+            "flags": [
+              "local"
+            ],
+            "source": "planner"
+          },
+          {
+            "keyword": "commercial ac repair tucson",
+            "volume": 10,
+            "kd": 0,
+            "cpc_low": 0.0,
+            "cpc_high": 0.0,
+            "funnel": "BOFU",
+            "intent": "transactional",
+            "trend": "UNKNOWN",
+            "peak_months": "",
+            "ai_overview_prone": false,
+            "flags": [
+              "local"
+            ],
+            "source": "planner"
+          },
+          {
+            "keyword": "ac tune-up tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac not cooling repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac blowing warm air repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac frozen coil repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac refrigerant leak repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac capacitor replacement tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac compressor repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac compressor replacement tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac condenser repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac condenser replacement tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac evaporator coil replacement tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac emergency repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac not turning on repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac water leaking repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac strange noise repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "central air conditioning repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "central air installation tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "central air replacement tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac unit replacement cost call tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "same-day ac repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "24/7 emergency ac repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ac freon recharge tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "residential ac condenser cleaning tucson",
+            "volume": 0
+          }
+        ],
+        "total_volume": 2200,
+        "questions": [],
+        "entities_to_mention": [],
+        "page_type": "leaf",
+        "parent_category": "AC",
+        "supporting_keywords": []
+      },
+      {
+        "slug": "furnace-repair",
+        "url": "/tucson-hvac/furnace-repair/",
+        "primary_keyword": "furnace repair tucson",
+        "keywords": [
+          {
+            "keyword": "furnace repair tucson",
+            "volume": 90,
+            "kd": 0,
+            "cpc_low": 0.0,
+            "cpc_high": 0.0,
+            "funnel": "BOFU",
+            "intent": "transactional",
+            "trend": "UNKNOWN",
+            "peak_months": "",
+            "ai_overview_prone": false,
+            "flags": [
+              "local"
+            ],
+            "source": "planner"
+          },
+          {
+            "keyword": "furnace replacement tucson",
+            "volume": 10,
+            "kd": 0,
+            "cpc_low": 0.0,
+            "cpc_high": 0.0,
+            "funnel": "BOFU",
+            "intent": "transactional",
+            "trend": "UNKNOWN",
+            "peak_months": "",
+            "ai_overview_prone": false,
+            "flags": [
+              "local"
+            ],
+            "source": "planner"
+          },
+          {
+            "keyword": "furnace installation tucson",
+            "volume": 10,
+            "kd": 0,
+            "cpc_low": 0.0,
+            "cpc_high": 0.0,
+            "funnel": "BOFU",
+            "intent": "transactional",
+            "trend": "UNKNOWN",
+            "peak_months": "",
+            "ai_overview_prone": false,
+            "flags": [
+              "local"
+            ],
+            "source": "planner"
+          },
+          {
+            "keyword": "furnace cleaning tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace tune-up tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace maintenance tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace inspection tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace not heating repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace not igniting repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace pilot light repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace igniter replacement tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace flame sensor replacement tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace blower motor repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace blower motor replacement tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace short cycling repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace strange noise repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace cracked heat exchanger replacement tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace emergency repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace no heat repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace gas valve repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace control board repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace filter replacement service tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "gas furnace repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "electric furnace repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "oil furnace repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "high-efficiency furnace installation tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "two-stage furnace installation tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "variable-speed furnace installation tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "furnace replacement cost call tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "same-day furnace repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "24/7 emergency heating repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "heating system replacement tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "heating system installation tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "home heating tune-up tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "commercial furnace repair tucson",
+            "volume": 0
+          }
+        ],
+        "total_volume": 110,
+        "questions": [],
+        "entities_to_mention": [],
+        "page_type": "leaf",
+        "parent_category": "Furnace",
+        "supporting_keywords": []
+      },
+      {
+        "slug": "heat-pump-repair",
+        "url": "/tucson-hvac/heat-pump-repair/",
+        "primary_keyword": "heat pump repair tucson",
+        "keywords": [
+          {
+            "keyword": "heat pump repair tucson",
+            "volume": 10,
+            "kd": 0,
+            "cpc_low": 0.0,
+            "cpc_high": 0.0,
+            "funnel": "BOFU",
+            "intent": "transactional",
+            "trend": "UNKNOWN",
+            "peak_months": "",
+            "ai_overview_prone": false,
+            "flags": [
+              "local"
+            ],
+            "source": "planner"
+          }
+        ],
+        "total_volume": 10,
+        "questions": [],
+        "entities_to_mention": [],
+        "page_type": "leaf",
+        "parent_category": "Heat Pump",
+        "supporting_keywords": []
+      },
+      {
+        "slug": "thermostat-repair",
+        "url": "/tucson-hvac/thermostat-repair/",
+        "primary_keyword": "thermostat repair tucson",
+        "keywords": [
+          {
+            "keyword": "thermostat repair tucson",
+            "volume": 10,
+            "kd": 0,
+            "cpc_low": 0.0,
+            "cpc_high": 0.0,
+            "funnel": "BOFU",
+            "intent": "transactional",
+            "trend": "UNKNOWN",
+            "peak_months": "",
+            "ai_overview_prone": false,
+            "flags": [
+              "local"
+            ],
+            "source": "planner"
+          },
+          {
+            "keyword": "thermostat installation tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "thermostat replacement tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "smart thermostat installation tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "programmable thermostat installation tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "wi-fi thermostat installation tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "nest thermostat installation tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "ecobee thermostat installation tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "honeywell thermostat replacement tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "thermostat not working tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "thermostat wiring repair tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "thermostat calibration tucson",
+            "volume": 0
+          },
+          {
+            "keyword": "thermostat not reading temperature correctly tucson",
+            "volume": 0
+          }
+        ],
+        "total_volume": 10,
+        "questions": [],
+        "entities_to_mention": [],
+        "page_type": "leaf",
+        "parent_category": "Thermostat",
+        "supporting_keywords": []
+      }
+    ],
+    "existing_pages": [],
+    "areas": [],
+    "dropped": [
+      {
+        "item": "Cooling System",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Commercial HVAC (rooftop Units, Chillers)",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Commercial HVAC Maintenance Plan",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Commercial Rooftop Unit",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Replacing an older thermostat",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Smart thermostat installation",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Nest thermostat installation",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Ecobee thermostat installation",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Honeywell thermostat replacement",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Thermostat common wire and control wiring",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Blank thermostat display",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Thermostat shows heat but furnace does not start",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Thermostat shows cooling but AC does not start",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Thermostat temperature accuracy complaints",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Wi-Fi thermostat replacement and local control problems",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Programmable thermostat installation and setup",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Thermostat compatibility before purchase or installation",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Thermostat problems after a recent replacement",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Thermostat calibration and replacement decisions",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Furnace ignition failures",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Furnace short cycling",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Furnace blower motor problems",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Furnace replacement planning",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Furnace replacement planning",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Furnace cleaning and tune up",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Central AC blowing warm air",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Frozen AC coil and icing",
+        "reason": "below_floor"
+      },
+      {
+        "item": "AC condensate and indoor water leaks",
+        "reason": "below_floor"
+      },
+      {
+        "item": "AC capacitor and startup problems",
+        "reason": "below_floor"
+      },
+      {
+        "item": "AC refrigerant leak repair",
+        "reason": "below_floor"
+      },
+      {
+        "item": "AC condenser cleaning and service",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Central AC replacement planning",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Commercial rooftop HVAC repair",
+        "reason": "below_floor"
+      },
+      {
+        "item": "Central AC Repair",
+        "reason": "no_category"
+      },
+      {
+        "item": "Emergency AC Repair",
+        "reason": "no_category"
+      },
+      {
+        "item": "Commercial HVAC Repair",
+        "reason": "no_category"
+      }
+    ],
+    "notes": "4 page(s) for Tucson HVAC, all volume-gated at 10/mo and all mapped to the CSV taxonomy's categories (no Mode 3 plan supplied — questions are the taxonomy's own problem-cluster phrases, entities are explicit [] unless Claude filled them); 0 already-built service(s) linked/recorded, never rebuilt. Build the main page NEW, then one page per entry in pages[], in volume order (sub-service pages nested under their parent page). A category gets its own page only when it has more than 3 child pages (category_page true); smaller categories are grouping only — their services hang directly under the main page and their supporting keywords are folded into the service pages (or the main page). No /areas/ URL is generated or linked by this plan."
+  }
+}
