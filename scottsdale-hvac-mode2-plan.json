@@ -15,13 +15,318 @@
     "keyword_source": "planner",
     "note": "Google Keyword Planner reports no value between 1 and 9 — its lowest bucket is 10. Units below the floor were measured and found without demand; building pages for them would be doorway content. Unmeasured units were not built either — a page needs its own measured volume. Dropped below-floor and unmeasured items, plus unmeasured members of kept clusters, are recorded as supporting_keywords[] on their category, for the parent page's content — never as standalone pages.",
     "pages_kept": 3,
-    "pages_dropped": 37,
+    "pages_dropped": 97,
     "already_built": 0,
     "coverage": {
       "checked": 246,
-      "covered": 244,
+      "covered": 183,
       "nowhere": [],
       "excluded": [
+        {
+          "item": "thermostat replacement",
+          "group": "Approved niches",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "smart thermostat installation",
+          "group": "Approved niches",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "programmable thermostat installation",
+          "group": "Approved niches",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "wi-fi thermostat installation",
+          "group": "Approved niches",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "nest thermostat installation",
+          "group": "Approved niches",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "ecobee thermostat installation",
+          "group": "Approved niches",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "honeywell thermostat replacement",
+          "group": "Approved niches",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat repair",
+          "group": "Approved niches",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat wiring repair",
+          "group": "Approved niches",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat calibration",
+          "group": "Approved niches",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat replacement service near me",
+          "group": "Replacing an older thermostat",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "who replaces old thermostats",
+          "group": "Replacing an older thermostat",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "replace manual thermostat with programmable",
+          "group": "Replacing an older thermostat",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat installation cost",
+          "group": "Replacing an older thermostat",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat replacement [city]",
+          "group": "Replacing an older thermostat",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "smart thermostat installer near me",
+          "group": "Smart thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "professional smart thermostat installation",
+          "group": "Smart thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "who installs wifi thermostats",
+          "group": "Smart thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "smart thermostat installation service",
+          "group": "Smart thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "smart thermostat installation cost",
+          "group": "Smart thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "nest thermostat installation near me",
+          "group": "Nest thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "professional nest thermostat installer",
+          "group": "Nest thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "who can install my nest thermostat",
+          "group": "Nest thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "nest thermostat wiring service",
+          "group": "Nest thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "nest thermostat installation cost",
+          "group": "Nest thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "ecobee thermostat installation near me",
+          "group": "Ecobee thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "who installs ecobee thermostats",
+          "group": "Ecobee thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "ecobee thermostat wiring help professional",
+          "group": "Ecobee thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "ecobee installation service cost",
+          "group": "Ecobee thermostat installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "honeywell thermostat replacement near me",
+          "group": "Honeywell thermostat replacement",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "honeywell thermostat installer",
+          "group": "Honeywell thermostat replacement",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "replace old honeywell thermostat service",
+          "group": "Honeywell thermostat replacement",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "honeywell wifi thermostat installation help",
+          "group": "Honeywell thermostat replacement",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat c wire installation service",
+          "group": "Thermostat common wire and control wiring",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat wiring repair near me",
+          "group": "Thermostat common wire and control wiring",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "hvac technician to wire thermostat",
+          "group": "Thermostat common wire and control wiring",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "new thermostat wiring needed",
+          "group": "Thermostat common wire and control wiring",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat screen blank hvac repair",
+          "group": "Blank thermostat display",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "blank thermostat display service near me",
+          "group": "Blank thermostat display",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat reading wrong temperature repair",
+          "group": "Thermostat temperature accuracy complaints",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat temperature inaccurate technician",
+          "group": "Thermostat temperature accuracy complaints",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat says warmer than room",
+          "group": "Thermostat temperature accuracy complaints",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat calibration service near me",
+          "group": "Thermostat temperature accuracy complaints",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "wifi thermostat replacement installer",
+          "group": "Wi-Fi thermostat replacement and local control problems",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "smart thermostat offline hvac technician",
+          "group": "Wi-Fi thermostat replacement and local control problems",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat wifi installation help",
+          "group": "Wi-Fi thermostat replacement and local control problems",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "professional wifi thermostat setup",
+          "group": "Wi-Fi thermostat replacement and local control problems",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "programmable thermostat installation service",
+          "group": "Programmable thermostat installation and setup",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "replace manual thermostat with digital",
+          "group": "Programmable thermostat installation and setup",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "programmable thermostat installer near me",
+          "group": "Programmable thermostat installation and setup",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat schedule setup technician",
+          "group": "Programmable thermostat installation and setup",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "digital thermostat replacement cost",
+          "group": "Programmable thermostat installation and setup",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "can a technician check thermostat compatibility",
+          "group": "Thermostat compatibility before purchase or installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat compatibility inspection",
+          "group": "Thermostat compatibility before purchase or installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "installer to choose compatible thermostat",
+          "group": "Thermostat compatibility before purchase or installation",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "technician to fix thermostat installation",
+          "group": "Thermostat problems after a recent replacement",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat wiring correction service",
+          "group": "Thermostat problems after a recent replacement",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat calibration service",
+          "group": "Thermostat calibration and replacement decisions",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "can my thermostat be calibrated technician",
+          "group": "Thermostat calibration and replacement decisions",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat calibration or replacement",
+          "group": "Thermostat calibration and replacement decisions",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
+        {
+          "item": "thermostat adjustment service near me",
+          "group": "Thermostat calibration and replacement decisions",
+          "reason": "hub_supporting_cap — no matching service page and the main page already carries 24 supporting items; recorded in dropped[]"
+        },
         {
           "item": "emergency ac repair",
           "group": null,
@@ -52,162 +357,173 @@
       "entities_to_mention": [],
       "parent_category": null,
       "supporting_keywords": [
-        "cooling system repair",
-        "cooling system replacement",
-        "cooling system installation",
-        "commercial hvac (rooftop units, chillers)",
-        "thermostat installation",
-        "thermostat replacement",
-        "smart thermostat installation",
-        "programmable thermostat installation",
-        "wi-fi thermostat installation",
-        "nest thermostat installation",
-        "ecobee thermostat installation",
-        "honeywell thermostat replacement",
-        "thermostat repair",
-        "thermostat not working",
-        "thermostat wiring repair",
-        "thermostat calibration",
-        "thermostat not reading temperature correctly",
-        "commercial hvac maintenance plan",
-        "commercial rooftop unit repair",
-        "thermostat replacement service near me",
-        "who replaces old thermostats",
-        "replace manual thermostat with programmable",
-        "thermostat installation cost",
-        "smart thermostat installer near me",
-        "professional smart thermostat installation",
-        "who installs wifi thermostats",
-        "smart thermostat installation service",
-        "smart thermostat installation cost",
-        "nest thermostat installation near me",
-        "professional nest thermostat installer",
-        "who can install my nest thermostat",
-        "nest thermostat wiring service",
-        "nest thermostat installation cost",
-        "ecobee thermostat installation near me",
-        "ecobee installer for existing furnace",
-        "who installs ecobee thermostats",
-        "ecobee thermostat wiring help professional",
-        "ecobee installation service cost",
-        "honeywell thermostat replacement near me",
-        "honeywell thermostat installer",
-        "replace old honeywell thermostat service",
-        "honeywell thermostat not working technician",
-        "honeywell wifi thermostat installation help",
-        "thermostat c wire installation service",
-        "smart thermostat no c wire installer",
-        "thermostat wiring repair near me",
-        "hvac technician to wire thermostat",
-        "new thermostat wiring needed",
-        "thermostat screen blank hvac repair",
-        "thermostat has no power technician",
-        "blank thermostat display service near me",
-        "thermostat screen went black no heat",
-        "thermostat not turning on repair",
-        "thermostat says heat on but furnace not running",
-        "new thermostat furnace not turning on",
-        "thermostat not calling for heat repair",
-        "hvac technician thermostat heat issue",
-        "thermostat repair no heat near me",
-        "thermostat says cool on but ac not running",
-        "new thermostat ac wont turn on",
-        "thermostat not controlling air conditioner",
-        "hvac thermostat cooling problem service",
-        "thermostat repair ac not starting",
-        "thermostat reading wrong temperature repair",
-        "thermostat temperature inaccurate technician",
-        "thermostat says warmer than room",
-        "thermostat calibration service near me",
-        "thermostat not reaching set temperature",
-        "wifi thermostat replacement installer",
-        "smart thermostat offline hvac technician",
-        "wifi thermostat stopped controlling heat",
-        "thermostat wifi installation help",
-        "professional wifi thermostat setup",
-        "programmable thermostat installation service",
-        "replace manual thermostat with digital",
-        "programmable thermostat installer near me",
-        "thermostat schedule setup technician",
-        "digital thermostat replacement cost",
-        "can a technician check thermostat compatibility",
-        "smart thermostat compatible with old furnace installer",
-        "thermostat compatibility inspection",
-        "which thermostat will work with my furnace service",
-        "installer to choose compatible thermostat",
-        "thermostat installed now no heat",
-        "ac stopped working after thermostat replacement",
-        "technician to fix thermostat installation",
-        "new thermostat not working professional help",
-        "thermostat wiring correction service",
-        "thermostat calibration service",
-        "can my thermostat be calibrated technician",
-        "thermostat calibration or replacement",
-        "hvac technician temperature control problem",
-        "thermostat adjustment service near me",
-        "furnace not igniting repair near me",
-        "furnace tries to start but wont light",
-        "furnace igniter replacement service",
-        "flame sensor repair furnace technician",
-        "furnace pilot light keeps going out service",
-        "furnace turns on and off every few minutes",
-        "furnace keeps stopping before warm",
-        "short cycling furnace technician near me",
-        "heating system repeated starts repair",
-        "furnace blower motor repair near me",
-        "furnace running no air blowing",
-        "furnace blower motor replacement cost",
-        "noisy furnace fan repair",
-        "furnace fan wont start service",
-        "furnace replacement contractor near me",
-        "replace old furnace installation",
-        "furnace repair or replace consultation",
-        "new furnace installation cost",
-        "furnace tune up near me",
-        "furnace cleaning service",
-        "heating maintenance appointment",
-        "furnace inspection before winter",
-        "professional furnace maintenance cost",
-        "ac blowing warm air repair near me",
-        "central air running but house hot",
-        "air conditioner not cooling service",
-        "ac suddenly stopped cooling technician",
-        "central ac warm air repair cost",
-        "frozen ac coil repair",
-        "air conditioner keeps freezing up",
-        "ice on ac line technician",
-        "central air frozen repair near me",
-        "ac freezes then stops cooling",
-        "ac leaking water inside repair",
-        "water under air conditioner service",
-        "central ac dripping water technician",
-        "ac condensate leak repair near me",
-        "air conditioner leaking onto floor",
-        "ac capacitor replacement service",
-        "air conditioner humming not starting",
-        "ac wont start technician near me",
-        "central ac capacitor repair cost",
-        "outside ac unit not turning on",
-        "ac refrigerant leak repair near me",
-        "air conditioner keeps losing refrigerant",
-        "central ac leak detection service",
-        "ac recharge and leak repair",
-        "air conditioner low refrigerant technician",
-        "ac condenser cleaning service",
-        "outdoor air conditioner cleaning near me",
-        "professional condenser coil cleaning",
-        "central ac maintenance cleaning",
-        "ac unit dirty outside service",
-        "central ac replacement contractor",
-        "new central air installation cost",
-        "replace old air conditioner near me",
-        "ac repair versus replacement consultation",
-        "central air conditioning replacement service",
-        "commercial rooftop hvac repair",
         "rooftop ac unit not cooling service",
-        "commercial rtu repair near me",
+        "thermostat not turning on repair",
+        "thermostat installed now no heat",
+        "thermostat screen went black no heat",
+        "thermostat not working",
+        "commercial hvac maintenance plan",
+        "commercial rooftop hvac repair",
         "rooftop furnace repair contractor",
-        "commercial hvac maintenance service"
+        "commercial hvac maintenance service",
+        "commercial hvac (rooftop units, chillers)",
+        "thermostat not reading temperature correctly",
+        "ecobee installer for existing furnace",
+        "honeywell thermostat not working technician",
+        "thermostat has no power technician",
+        "thermostat not reaching set temperature",
+        "wifi thermostat stopped controlling heat",
+        "hvac technician temperature control problem",
+        "commercial rtu repair near me",
+        "smart thermostat no c wire installer",
+        "ac stopped working after thermostat replacement",
+        "new thermostat not working professional help",
+        "smart thermostat compatible with old furnace installer",
+        "which thermostat will work with my furnace service",
+        "thermostat installation"
+      ],
+      "supporting_clusters": [
+        {
+          "heading": "Commercial Rooftop HVAC Repair",
+          "items": [
+            "rooftop ac unit not cooling service",
+            "commercial rooftop hvac repair",
+            "rooftop furnace repair contractor",
+            "commercial hvac maintenance service",
+            "commercial rtu repair near me"
+          ],
+          "paragraphs": [
+            "In Scottsdale, commercial rooftop HVAC repair work starts with finding the real cause, not swapping parts on a hunch. The same appointment can cover rooftop ac unit not cooling service alongside commercial rooftop hvac repair when both show up together. Homeowners dealing with rooftop furnace repair contractor usually want a clear answer on what failed and what the repair involves. If commercial hvac maintenance service sounds like your situation, mention the symptoms when you book so the right parts come along.",
+            "The technician explains what was found before any work goes ahead, so there are no surprises halfway through. If commercial rtu repair near me is what you need, start by describing the symptoms — when they started and what changed. After the repair, the system is run and checked so you can see it working before the visit ends."
+          ]
+        },
+        {
+          "heading": "Blank Thermostat Display",
+          "items": [
+            "thermostat not turning on repair",
+            "thermostat screen went black no heat",
+            "thermostat has no power technician"
+          ],
+          "paragraphs": [
+            "Homes in Scottsdale run their systems hard, and blank thermostat display is where small faults tend to show up first. Homeowners dealing with thermostat not turning on repair usually want a clear answer on what failed and what the repair involves. If thermostat screen went black no heat sounds like your situation, mention the symptoms when you book so the right parts come along.",
+            "For thermostat has no power technician, the technician checks the obvious causes first, then tests before replacing anything. After the repair, the system is run and checked so you can see it working before the visit ends."
+          ]
+        },
+        {
+          "heading": "Thermostat Problems After a Recent Replacement",
+          "items": [
+            "thermostat installed now no heat",
+            "ac stopped working after thermostat replacement",
+            "new thermostat not working professional help"
+          ],
+          "paragraphs": [
+            "With thermostat problems after a recent replacement, a local technician checks the system step by step before recommending a repair. It is common to pair thermostat installed now no heat with ac stopped working after thermostat replacement, especially in older homes where several parts age together. For new thermostat not working professional help, the technician checks the obvious causes first, then tests before replacing anything.",
+            "Older systems get the same careful checks as newer ones; age alone does not decide the repair. If a part needs replacing, you hear why first and what the options are."
+          ]
+        },
+        {
+          "heading": "Thermostat",
+          "items": [
+            "thermostat not working",
+            "thermostat not reading temperature correctly",
+            "thermostat installation"
+          ],
+          "paragraphs": [
+            "Scottsdale weather puts real strain on home systems, which is why thermostat calls stay steady through the year. For thermostat not working, the technician checks the obvious causes first, then tests before replacing anything. Plenty of calls start as thermostat not reading temperature correctly, and the fix depends on what the diagnosis finds on site.",
+            "With thermostat installation, a small fault can look like a big one, so testing matters before any part is swapped. Older systems get the same careful checks as newer ones; age alone does not decide the repair."
+          ]
+        },
+        {
+          "heading": "Commercial HVAC (Rooftop Units, Chillers)",
+          "items": [
+            "commercial hvac (rooftop units, chillers)"
+          ],
+          "paragraphs": [
+            "A careful diagnosis matters with commercial HVAC (rooftop units, chillers): the symptom on the surface is not always the fault underneath. Plenty of calls start as commercial hvac (rooftop units, chillers), and the fix depends on what the diagnosis finds on site.",
+            "The goal is straightforward: find the fault, fix it properly, and leave the system running as it should. Mention any error codes, noises, or recent changes when you book — they help the technician arrive prepared."
+          ]
+        },
+        {
+          "heading": "Ecobee Thermostat Installation",
+          "items": [
+            "ecobee installer for existing furnace"
+          ],
+          "paragraphs": [
+            "Local technicians see ecobee thermostat installation in Scottsdale homes of every age, from new builds to older properties on original equipment. With ecobee installer for existing furnace, a small fault can look like a big one, so testing matters before any part is swapped.",
+            "Booking takes one call: describe what the system is doing and a local technician takes it from there. The goal is straightforward: find the fault, fix it properly, and leave the system running as it should."
+          ]
+        },
+        {
+          "heading": "Honeywell Thermostat Replacement",
+          "items": [
+            "honeywell thermostat not working technician"
+          ],
+          "paragraphs": [
+            "Getting honeywell thermostat replacement right means testing the whole system, not just the part that looks broken. A visit for honeywell thermostat not working technician covers the checks that separate a wiring issue from a failed component.",
+            "Small faults left alone have a way of becoming bigger ones, so it is worth having the system looked at properly. Booking takes one call: describe what the system is doing and a local technician takes it from there."
+          ]
+        },
+        {
+          "heading": "Thermostat Temperature Accuracy Complaints",
+          "items": [
+            "thermostat not reaching set temperature"
+          ],
+          "paragraphs": [
+            "For Scottsdale homeowners, thermostat temperature accuracy complaints is about comfort first and equipment second — and both get checked on the visit. Local technicians handle thermostat not reaching set temperature in homes across Scottsdale every week, on systems old and new.",
+            "The technician explains what was found before any work goes ahead, so there are no surprises halfway through. Small faults left alone have a way of becoming bigger ones, so it is worth having the system looked at properly."
+          ]
+        },
+        {
+          "heading": "Wi-Fi Thermostat Replacement and Local Control Problems",
+          "items": [
+            "wifi thermostat stopped controlling heat"
+          ],
+          "paragraphs": [
+            "Nobody plans for wi-fi thermostat replacement and local control problems trouble, so the visit is kept simple: diagnose first, then talk through the options. When wifi thermostat stopped controlling heat is what you need, the first step is a proper look at the system rather than a guess at parts.",
+            "After the repair, the system is run and checked so you can see it working before the visit ends. The technician explains what was found before any work goes ahead, so there are no surprises halfway through."
+          ]
+        },
+        {
+          "heading": "Thermostat Calibration and Replacement Decisions",
+          "items": [
+            "hvac technician temperature control problem"
+          ],
+          "paragraphs": [
+            "Trouble with thermostat calibration and replacement decisions rarely fixes itself, and catching it early usually keeps the repair smaller. Homeowners dealing with hvac technician temperature control problem usually want a clear answer on what failed and what the repair involves.",
+            "If a part needs replacing, you hear why first and what the options are. After the repair, the system is run and checked so you can see it working before the visit ends."
+          ]
+        },
+        {
+          "heading": "Thermostat Common Wire and Control Wiring",
+          "items": [
+            "smart thermostat no c wire installer"
+          ],
+          "paragraphs": [
+            "In Scottsdale, thermostat common wire and control wiring work starts with finding the real cause, not swapping parts on a hunch. If smart thermostat no c wire installer sounds like your situation, mention the symptoms when you book so the right parts come along.",
+            "Older systems get the same careful checks as newer ones; age alone does not decide the repair. If a part needs replacing, you hear why first and what the options are."
+          ]
+        },
+        {
+          "heading": "Thermostat Compatibility Before Purchase or Installation",
+          "items": [
+            "smart thermostat compatible with old furnace installer",
+            "which thermostat will work with my furnace service"
+          ],
+          "paragraphs": [
+            "Homes in Scottsdale run their systems hard, and thermostat compatibility before purchase or installation is where small faults tend to show up first. For smart thermostat compatible with old furnace installer, the technician checks the obvious causes first, then tests before replacing anything. Plenty of calls start as which thermostat will work with my furnace service, and the fix depends on what the diagnosis finds on site.",
+            "Mention any error codes, noises, or recent changes when you book — they help the technician arrive prepared. Older systems get the same careful checks as newer ones; age alone does not decide the repair."
+          ]
+        },
+        {
+          "heading": "More HVAC Services",
+          "items": [
+            "commercial hvac maintenance plan"
+          ],
+          "paragraphs": [
+            "With HVAC, a local technician checks the system step by step before recommending a repair. Plenty of calls start as commercial hvac maintenance plan, and the fix depends on what the diagnosis finds on site.",
+            "The goal is straightforward: find the fault, fix it properly, and leave the system running as it should. Mention any error codes, noises, or recent changes when you book — they help the technician arrive prepared."
+          ]
+        }
       ],
       "note": "service-city main page — build it NEW at this URL; it links to the service pages below, to the sibling mini-sites in areas[], and to linkable existing pages only. It does NOT replace or edit any existing page, and no /areas/ URL is generated or linked."
     },
@@ -226,7 +542,8 @@
         "supporting_keywords": [],
         "title": "AC Repair, AC Installation & AC Replacement in Scottsdale",
         "meta_description": "AC Repair, AC Installation & AC Replacement in Scottsdale. Arizona Home Service Pros.",
-        "h1": "AC Repair, AC Installation & AC Replacement in Scottsdale"
+        "h1": "AC Repair, AC Installation & AC Replacement in Scottsdale",
+        "supporting_clusters": []
       },
       {
         "name": "Furnace",
@@ -239,7 +556,8 @@
         "supporting_keywords": [],
         "title": "Furnace Repair, Furnace Replacement & Furnace Installation in Scottsdale",
         "meta_description": "Furnace Repair, Furnace Replacement & Furnace Installation in Scottsdale. Arizona Home Service Pros.",
-        "h1": "Furnace Repair, Furnace Replacement & Furnace Installation in Scottsdale"
+        "h1": "Furnace Repair, Furnace Replacement & Furnace Installation in Scottsdale",
+        "supporting_clusters": []
       },
       {
         "name": "Heat Pump",
@@ -252,7 +570,8 @@
         "supporting_keywords": [],
         "title": "Heat Pump Repair in Scottsdale",
         "meta_description": "Heat Pump Repair in Scottsdale. Arizona Home Service Pros.",
-        "h1": "Heat Pump Repair in Scottsdale"
+        "h1": "Heat Pump Repair in Scottsdale",
+        "supporting_clusters": []
       }
     ],
     "pages": [
@@ -278,7 +597,7 @@
             "source": "planner"
           },
           {
-            "keyword": "air conditioner installation scottsdale",
+            "keyword": "ac installation scottsdale",
             "volume": 90,
             "kd": 0,
             "cpc_low": 0.0,
@@ -431,7 +750,224 @@
         "entities_to_mention": [],
         "page_type": "leaf",
         "parent_category": "AC",
-        "supporting_keywords": []
+        "supporting_keywords": [
+          "cooling system repair",
+          "cooling system replacement",
+          "cooling system installation",
+          "commercial rooftop unit repair",
+          "thermostat says cool on but ac not running",
+          "new thermostat ac wont turn on",
+          "thermostat not controlling air conditioner",
+          "hvac thermostat cooling problem service",
+          "thermostat repair ac not starting",
+          "ac blowing warm air repair near me",
+          "central air running but house hot",
+          "air conditioner not cooling service",
+          "ac suddenly stopped cooling technician",
+          "central ac warm air repair cost",
+          "frozen ac coil repair",
+          "air conditioner keeps freezing up",
+          "ice on ac line technician",
+          "central air frozen repair near me",
+          "ac freezes then stops cooling",
+          "ac leaking water inside repair",
+          "water under air conditioner service",
+          "central ac dripping water technician",
+          "ac condensate leak repair near me",
+          "air conditioner leaking onto floor",
+          "ac capacitor replacement service",
+          "air conditioner humming not starting",
+          "ac wont start technician near me",
+          "central ac capacitor repair cost",
+          "outside ac unit not turning on",
+          "ac refrigerant leak repair near me",
+          "air conditioner keeps losing refrigerant",
+          "central ac leak detection service",
+          "ac recharge and leak repair",
+          "air conditioner low refrigerant technician",
+          "ac condenser cleaning service",
+          "outdoor air conditioner cleaning near me",
+          "professional condenser coil cleaning",
+          "central ac maintenance cleaning",
+          "ac unit dirty outside service",
+          "central ac replacement contractor",
+          "new central air installation cost",
+          "replace old air conditioner near me",
+          "ac repair versus replacement consultation",
+          "central air conditioning replacement service"
+        ],
+        "supporting_clusters": [
+          {
+            "heading": "Cooling System",
+            "items": [
+              "cooling system repair",
+              "cooling system replacement",
+              "cooling system installation"
+            ],
+            "paragraphs": [
+              "In Scottsdale, cooling system work starts with finding the real cause, not swapping parts on a hunch. The same appointment can cover cooling system repair alongside cooling system replacement when both show up together. Homeowners dealing with cooling system installation usually want a clear answer on what failed and what the repair involves.",
+              "After the repair, the system is run and checked so you can see it working before the visit ends. The technician explains what was found before any work goes ahead, so there are no surprises halfway through."
+            ]
+          },
+          {
+            "heading": "Commercial Rooftop Unit",
+            "items": [
+              "commercial rooftop unit repair",
+              "commercial ac repair scottsdale"
+            ],
+            "paragraphs": [
+              "Homes in Scottsdale run their systems hard, and commercial rooftop unit is where small faults tend to show up first. Homeowners dealing with commercial rooftop unit repair usually want a clear answer on what failed and what the repair involves. If commercial ac repair scottsdale sounds like your situation, mention the symptoms when you book so the right parts come along.",
+              "If a part needs replacing, you hear why first and what the options are. After the repair, the system is run and checked so you can see it working before the visit ends."
+            ]
+          },
+          {
+            "heading": "Thermostat Shows Cooling But AC Does Not Start",
+            "items": [
+              "thermostat says cool on but ac not running",
+              "new thermostat ac wont turn on",
+              "thermostat not controlling air conditioner",
+              "hvac thermostat cooling problem service",
+              "thermostat repair ac not starting",
+              "ac installation scottsdale",
+              "ac not cooling repair scottsdale",
+              "same-day ac repair scottsdale"
+            ],
+            "paragraphs": [
+              "With thermostat shows cooling but AC does not start, a local technician checks the system step by step before recommending a repair. It is common to pair thermostat says cool on but ac not running with new thermostat ac wont turn on, especially in older homes where several parts age together. For thermostat not controlling air conditioner, the technician checks the obvious causes first, then tests before replacing anything.",
+              "Plenty of calls start as hvac thermostat cooling problem service, and the fix depends on what the diagnosis finds on site. If a part needs replacing, you hear why first and what the options are. Some homes need thermostat repair ac not starting at the same time as ac installation scottsdale, so both are checked before work starts.",
+              "A visit for ac not cooling repair scottsdale covers the checks that separate a wiring issue from a failed component. Local technicians handle same-day ac repair scottsdale in homes across Scottsdale every week, on systems old and new. Older systems get the same careful checks as newer ones; age alone does not decide the repair."
+            ]
+          },
+          {
+            "heading": "Central AC Blowing Warm Air",
+            "items": [
+              "ac blowing warm air repair near me",
+              "central air running but house hot",
+              "air conditioner not cooling service",
+              "ac suddenly stopped cooling technician",
+              "central ac warm air repair cost",
+              "air conditioner replacement scottsdale",
+              "ac blowing warm air repair scottsdale",
+              "central air conditioning repair scottsdale",
+              "central air replacement scottsdale"
+            ],
+            "paragraphs": [
+              "Scottsdale weather puts real strain on home systems, which is why central AC blowing warm air calls stay steady through the year. For central air running but house hot, the technician checks the obvious causes first, then tests before replacing anything. Plenty of calls start as air conditioner not cooling service, and the fix depends on what the diagnosis finds on site. Some homes need ac suddenly stopped cooling technician at the same time as central ac warm air repair cost, so both are checked before work starts.",
+              "Older systems get the same careful checks as newer ones; age alone does not decide the repair. A visit for air conditioner replacement scottsdale covers the checks that separate a wiring issue from a failed component. Local technicians handle ac blowing warm air repair scottsdale in homes across Scottsdale every week, on systems old and new. The same appointment can cover central air conditioning repair scottsdale alongside central air replacement scottsdale when both show up together.",
+              "Mention any error codes, noises, or recent changes when you book — they help the technician arrive prepared. If ac blowing warm air repair near me is what you need, start by describing the symptoms — when they started and what changed. The goal is straightforward: find the fault, fix it properly, and leave the system running as it should."
+            ]
+          },
+          {
+            "heading": "Frozen AC Coil and Icing",
+            "items": [
+              "frozen ac coil repair",
+              "air conditioner keeps freezing up",
+              "ice on ac line technician",
+              "central air frozen repair near me",
+              "ac freezes then stops cooling",
+              "ac maintenance scottsdale",
+              "ac frozen coil repair scottsdale",
+              "ac evaporator coil replacement scottsdale"
+            ],
+            "paragraphs": [
+              "A careful diagnosis matters with frozen AC coil and icing: the symptom on the surface is not always the fault underneath. The same appointment can cover frozen ac coil repair alongside air conditioner keeps freezing up when both show up together. With ice on ac line technician, a small fault can look like a big one, so testing matters before any part is swapped.",
+              "A visit for ac freezes then stops cooling covers the checks that separate a wiring issue from a failed component. Mention any error codes, noises, or recent changes when you book — they help the technician arrive prepared. A technician can look at ac maintenance scottsdale and ac frozen coil repair scottsdale in one visit and explain how the two are connected.",
+              "When ac evaporator coil replacement scottsdale is what you need, the first step is a proper look at the system rather than a guess at parts. If central air frozen repair near me is what you need, start by describing the symptoms — when they started and what changed. The goal is straightforward: find the fault, fix it properly, and leave the system running as it should."
+            ]
+          },
+          {
+            "heading": "AC Condensate and Indoor Water Leaks",
+            "items": [
+              "ac leaking water inside repair",
+              "water under air conditioner service",
+              "central ac dripping water technician",
+              "ac condensate leak repair near me",
+              "air conditioner leaking onto floor",
+              "ac tune-up scottsdale",
+              "ac emergency repair scottsdale",
+              "ac water leaking repair scottsdale"
+            ],
+            "paragraphs": [
+              "Local technicians see AC condensate and indoor water leaks in Scottsdale homes of every age, from new builds to older properties on original equipment. With ac leaking water inside repair, a small fault can look like a big one, so testing matters before any part is swapped. A visit for water under air conditioner service covers the checks that separate a wiring issue from a failed component. A technician can look at central ac dripping water technician and air conditioner leaking onto floor in one visit and explain how the two are connected.",
+              "The goal is straightforward: find the fault, fix it properly, and leave the system running as it should. When ac tune-up scottsdale is what you need, the first step is a proper look at the system rather than a guess at parts. Homeowners dealing with ac emergency repair scottsdale usually want a clear answer on what failed and what the repair involves. If ac water leaking repair scottsdale sounds like your situation, mention the symptoms when you book so the right parts come along.",
+              "Booking takes one call: describe what the system is doing and a local technician takes it from there. If ac condensate leak repair near me is what you need, start by describing the symptoms — when they started and what changed. Small faults left alone have a way of becoming bigger ones, so it is worth having the system looked at properly."
+            ]
+          },
+          {
+            "heading": "AC Capacitor and Startup Problems",
+            "items": [
+              "ac capacitor replacement service",
+              "air conditioner humming not starting",
+              "ac wont start technician near me",
+              "central ac capacitor repair cost",
+              "outside ac unit not turning on",
+              "ac capacitor replacement scottsdale",
+              "ac not turning on repair scottsdale",
+              "ac unit replacement cost call scottsdale"
+            ],
+            "paragraphs": [
+              "Getting AC capacitor and startup problems right means testing the whole system, not just the part that looks broken. It is common to pair ac capacitor replacement service with air conditioner humming not starting, especially in older homes where several parts age together. Local technicians handle central ac capacitor repair cost in homes across Scottsdale every week, on systems old and new.",
+              "When outside ac unit not turning on is what you need, the first step is a proper look at the system rather than a guess at parts. Booking takes one call: describe what the system is doing and a local technician takes it from there. Some homes need ac capacitor replacement scottsdale at the same time as ac not turning on repair scottsdale, so both are checked before work starts.",
+              "If ac unit replacement cost call scottsdale sounds like your situation, mention the symptoms when you book so the right parts come along. If ac wont start technician near me is what you need, start by describing the symptoms — when they started and what changed. Small faults left alone have a way of becoming bigger ones, so it is worth having the system looked at properly."
+            ]
+          },
+          {
+            "heading": "AC Refrigerant Leak Repair",
+            "items": [
+              "ac refrigerant leak repair near me",
+              "air conditioner keeps losing refrigerant",
+              "central ac leak detection service",
+              "ac recharge and leak repair",
+              "air conditioner low refrigerant technician",
+              "ac refrigerant leak repair scottsdale",
+              "ac strange noise repair scottsdale",
+              "24/7 emergency ac repair scottsdale",
+              "ac freon recharge scottsdale"
+            ],
+            "paragraphs": [
+              "For Scottsdale homeowners, AC refrigerant leak repair is about comfort first and equipment second — and both get checked on the visit. Local technicians handle air conditioner keeps losing refrigerant in homes across Scottsdale every week, on systems old and new. When central ac leak detection service is what you need, the first step is a proper look at the system rather than a guess at parts. Some homes need ac recharge and leak repair at the same time as air conditioner low refrigerant technician, so both are checked before work starts.",
+              "Small faults left alone have a way of becoming bigger ones, so it is worth having the system looked at properly. If ac refrigerant leak repair scottsdale sounds like your situation, mention the symptoms when you book so the right parts come along. For ac strange noise repair scottsdale, the technician checks the obvious causes first, then tests before replacing anything. The same appointment can cover 24/7 emergency ac repair scottsdale alongside ac freon recharge scottsdale when both show up together.",
+              "The technician explains what was found before any work goes ahead, so there are no surprises halfway through. If ac refrigerant leak repair near me is what you need, start by describing the symptoms — when they started and what changed. After the repair, the system is run and checked so you can see it working before the visit ends."
+            ]
+          },
+          {
+            "heading": "AC Condenser Cleaning and Service",
+            "items": [
+              "ac condenser cleaning service",
+              "outdoor air conditioner cleaning near me",
+              "professional condenser coil cleaning",
+              "central ac maintenance cleaning",
+              "ac unit dirty outside service",
+              "ac cleaning scottsdale",
+              "ac condenser repair scottsdale",
+              "ac condenser replacement scottsdale",
+              "residential ac condenser cleaning scottsdale"
+            ],
+            "paragraphs": [
+              "Nobody plans for AC condenser cleaning and service trouble, so the visit is kept simple: diagnose first, then talk through the options. The same appointment can cover ac condenser cleaning service alongside professional condenser coil cleaning when both show up together. Homeowners dealing with central ac maintenance cleaning usually want a clear answer on what failed and what the repair involves. If ac unit dirty outside service sounds like your situation, mention the symptoms when you book so the right parts come along.",
+              "The technician explains what was found before any work goes ahead, so there are no surprises halfway through. A technician can look at ac cleaning scottsdale and ac condenser repair scottsdale in one visit and explain how the two are connected. Plenty of calls start as ac condenser replacement scottsdale, and the fix depends on what the diagnosis finds on site. With residential ac condenser cleaning scottsdale, a small fault can look like a big one, so testing matters before any part is swapped.",
+              "After the repair, the system is run and checked so you can see it working before the visit ends. Looking for outdoor air conditioner cleaning near me usually means the system is already misbehaving, so note when the problem happens and what the display shows. If a part needs replacing, you hear why first and what the options are."
+            ]
+          },
+          {
+            "heading": "Central AC Replacement Planning",
+            "items": [
+              "central ac replacement contractor",
+              "new central air installation cost",
+              "replace old air conditioner near me",
+              "ac repair versus replacement consultation",
+              "central air conditioning replacement service",
+              "ac compressor repair scottsdale",
+              "ac compressor replacement scottsdale",
+              "central air installation scottsdale"
+            ],
+            "paragraphs": [
+              "Trouble with central AC replacement planning rarely fixes itself, and catching it early usually keeps the repair smaller. Homeowners dealing with central ac replacement contractor usually want a clear answer on what failed and what the repair involves. If new central air installation cost sounds like your situation, mention the symptoms when you book so the right parts come along. A technician can look at ac repair versus replacement consultation and central air conditioning replacement service in one visit and explain how the two are connected.",
+              "After the repair, the system is run and checked so you can see it working before the visit ends. Plenty of calls start as ac compressor repair scottsdale, and the fix depends on what the diagnosis finds on site. With ac compressor replacement scottsdale, a small fault can look like a big one, so testing matters before any part is swapped. A visit for central air installation scottsdale covers the checks that separate a wiring issue from a failed component.",
+              "If a part needs replacing, you hear why first and what the options are. If replace old air conditioner near me is what you need, start by describing the symptoms — when they started and what changed. Older systems get the same careful checks as newer ones; age alone does not decide the repair."
+            ]
+          }
+        ]
       },
       {
         "slug": "furnace-repair",
@@ -656,7 +1192,160 @@
         "entities_to_mention": [],
         "page_type": "leaf",
         "parent_category": "Furnace",
-        "supporting_keywords": []
+        "supporting_keywords": [
+          "thermostat says heat on but furnace not running",
+          "new thermostat furnace not turning on",
+          "thermostat not calling for heat repair",
+          "hvac technician thermostat heat issue",
+          "thermostat repair no heat near me",
+          "furnace not igniting repair near me",
+          "furnace tries to start but wont light",
+          "furnace igniter replacement service",
+          "flame sensor repair furnace technician",
+          "furnace pilot light keeps going out service",
+          "furnace turns on and off every few minutes",
+          "furnace keeps stopping before warm",
+          "short cycling furnace technician near me",
+          "heating system repeated starts repair",
+          "furnace blower motor repair near me",
+          "furnace running no air blowing",
+          "furnace blower motor replacement cost",
+          "noisy furnace fan repair",
+          "furnace fan wont start service",
+          "furnace replacement contractor near me",
+          "replace old furnace installation",
+          "furnace repair or replace consultation",
+          "new furnace installation cost",
+          "furnace tune up near me",
+          "furnace cleaning service",
+          "heating maintenance appointment",
+          "furnace inspection before winter",
+          "professional furnace maintenance cost"
+        ],
+        "supporting_clusters": [
+          {
+            "heading": "Thermostat Shows Heat But Furnace Does Not Start",
+            "items": [
+              "thermostat says heat on but furnace not running",
+              "new thermostat furnace not turning on",
+              "thermostat not calling for heat repair",
+              "hvac technician thermostat heat issue",
+              "thermostat repair no heat near me",
+              "furnace maintenance scottsdale",
+              "furnace not heating repair scottsdale",
+              "furnace cracked heat exchanger replacement scottsdale",
+              "furnace no heat repair scottsdale",
+              "same-day furnace repair scottsdale"
+            ],
+            "paragraphs": [
+              "In Scottsdale, thermostat shows heat but furnace does not start work starts with finding the real cause, not swapping parts on a hunch. The same appointment can cover thermostat says heat on but furnace not running alongside new thermostat furnace not turning on when both show up together. Homeowners dealing with thermostat not calling for heat repair usually want a clear answer on what failed and what the repair involves. If hvac technician thermostat heat issue sounds like your situation, mention the symptoms when you book so the right parts come along.",
+              "The technician explains what was found before any work goes ahead, so there are no surprises halfway through. A technician can look at furnace maintenance scottsdale and furnace not heating repair scottsdale in one visit and explain how the two are connected. Plenty of calls start as furnace cracked heat exchanger replacement scottsdale, and the fix depends on what the diagnosis finds on site. With furnace no heat repair scottsdale, a small fault can look like a big one, so testing matters before any part is swapped.",
+              "After the repair, the system is run and checked so you can see it working before the visit ends. A visit for same-day furnace repair scottsdale covers the checks that separate a wiring issue from a failed component. If thermostat repair no heat near me is what you need, start by describing the symptoms — when they started and what changed. If a part needs replacing, you hear why first and what the options are."
+            ]
+          },
+          {
+            "heading": "Furnace Ignition Failures",
+            "items": [
+              "furnace not igniting repair near me",
+              "furnace tries to start but wont light",
+              "furnace igniter replacement service",
+              "flame sensor repair furnace technician",
+              "furnace pilot light keeps going out service",
+              "gas furnace repair scottsdale",
+              "furnace not igniting repair scottsdale",
+              "furnace pilot light repair scottsdale",
+              "furnace igniter replacement scottsdale",
+              "furnace flame sensor replacement scottsdale",
+              "furnace gas valve repair scottsdale"
+            ],
+            "paragraphs": [
+              "Homes in Scottsdale run their systems hard, and furnace ignition failures is where small faults tend to show up first. Homeowners dealing with furnace tries to start but wont light usually want a clear answer on what failed and what the repair involves. If furnace igniter replacement service sounds like your situation, mention the symptoms when you book so the right parts come along. A technician can look at flame sensor repair furnace technician and furnace pilot light keeps going out service in one visit and explain how the two are connected. After the repair, the system is run and checked so you can see it working before the visit ends.",
+              "Plenty of calls start as gas furnace repair scottsdale, and the fix depends on what the diagnosis finds on site. With furnace not igniting repair scottsdale, a small fault can look like a big one, so testing matters before any part is swapped. It is common to pair furnace pilot light repair scottsdale with furnace igniter replacement scottsdale, especially in older homes where several parts age together. If a part needs replacing, you hear why first and what the options are.",
+              "Local technicians handle furnace flame sensor replacement scottsdale in homes across Scottsdale every week, on systems old and new. When furnace gas valve repair scottsdale is what you need, the first step is a proper look at the system rather than a guess at parts. If furnace not igniting repair near me is what you need, start by describing the symptoms — when they started and what changed. Older systems get the same careful checks as newer ones; age alone does not decide the repair."
+            ]
+          },
+          {
+            "heading": "Furnace Short Cycling",
+            "items": [
+              "furnace turns on and off every few minutes",
+              "furnace keeps stopping before warm",
+              "short cycling furnace technician near me",
+              "heating system repeated starts repair",
+              "furnace replacement scottsdale",
+              "furnace tune-up scottsdale",
+              "furnace short cycling repair scottsdale",
+              "furnace filter replacement service scottsdale",
+              "high-efficiency furnace installation scottsdale",
+              "24/7 emergency heating repair scottsdale",
+              "heating system replacement scottsdale",
+              "heating system installation scottsdale"
+            ],
+            "paragraphs": [
+              "With furnace short cycling, a local technician checks the system step by step before recommending a repair. It is common to pair furnace turns on and off every few minutes with furnace keeps stopping before warm, especially in older homes where several parts age together. For heating system repeated starts repair, the technician checks the obvious causes first, then tests before replacing anything. Plenty of calls start as furnace replacement scottsdale, and the fix depends on what the diagnosis finds on site. If a part needs replacing, you hear why first and what the options are.",
+              "Some homes need furnace tune-up scottsdale at the same time as furnace short cycling repair scottsdale, so both are checked before work starts. A visit for furnace filter replacement service scottsdale covers the checks that separate a wiring issue from a failed component. Local technicians handle high-efficiency furnace installation scottsdale in homes across Scottsdale every week, on systems old and new. Older systems get the same careful checks as newer ones; age alone does not decide the repair.",
+              "The same appointment can cover 24/7 emergency heating repair scottsdale alongside heating system replacement scottsdale when both show up together. Homeowners dealing with heating system installation scottsdale usually want a clear answer on what failed and what the repair involves. Looking for short cycling furnace technician near me usually means the system is already misbehaving, so note when the problem happens and what the display shows. Mention any error codes, noises, or recent changes when you book — they help the technician arrive prepared."
+            ]
+          },
+          {
+            "heading": "Furnace Blower Motor Problems",
+            "items": [
+              "furnace blower motor repair near me",
+              "furnace running no air blowing",
+              "furnace blower motor replacement cost",
+              "noisy furnace fan repair",
+              "furnace fan wont start service",
+              "furnace inspection scottsdale",
+              "furnace blower motor repair scottsdale",
+              "furnace blower motor replacement scottsdale",
+              "two-stage furnace installation scottsdale",
+              "commercial furnace repair scottsdale"
+            ],
+            "paragraphs": [
+              "Scottsdale weather puts real strain on home systems, which is why furnace blower motor problems calls stay steady through the year. For furnace running no air blowing, the technician checks the obvious causes first, then tests before replacing anything. Plenty of calls start as furnace blower motor replacement cost, and the fix depends on what the diagnosis finds on site. Some homes need noisy furnace fan repair at the same time as furnace fan wont start service, so both are checked before work starts.",
+              "Older systems get the same careful checks as newer ones; age alone does not decide the repair. A visit for furnace inspection scottsdale covers the checks that separate a wiring issue from a failed component. Local technicians handle furnace blower motor repair scottsdale in homes across Scottsdale every week, on systems old and new. The same appointment can cover furnace blower motor replacement scottsdale alongside two-stage furnace installation scottsdale when both show up together.",
+              "Mention any error codes, noises, or recent changes when you book — they help the technician arrive prepared. Homeowners dealing with commercial furnace repair scottsdale usually want a clear answer on what failed and what the repair involves. Looking for furnace blower motor repair near me usually means the system is already misbehaving, so note when the problem happens and what the display shows. The goal is straightforward: find the fault, fix it properly, and leave the system running as it should."
+            ]
+          },
+          {
+            "heading": "Furnace Replacement Planning",
+            "items": [
+              "furnace replacement contractor near me",
+              "replace old furnace installation",
+              "furnace repair or replace consultation",
+              "new furnace installation cost",
+              "furnace installation scottsdale",
+              "furnace strange noise repair scottsdale",
+              "furnace emergency repair scottsdale",
+              "electric furnace repair scottsdale",
+              "variable-speed furnace installation scottsdale"
+            ],
+            "paragraphs": [
+              "A careful diagnosis matters with furnace replacement planning: the symptom on the surface is not always the fault underneath. The same appointment can cover replace old furnace installation alongside furnace repair or replace consultation when both show up together. With new furnace installation cost, a small fault can look like a big one, so testing matters before any part is swapped. A visit for furnace installation scottsdale covers the checks that separate a wiring issue from a failed component.",
+              "Mention any error codes, noises, or recent changes when you book — they help the technician arrive prepared. A technician can look at furnace strange noise repair scottsdale and furnace emergency repair scottsdale in one visit and explain how the two are connected. When electric furnace repair scottsdale is what you need, the first step is a proper look at the system rather than a guess at parts. Homeowners dealing with variable-speed furnace installation scottsdale usually want a clear answer on what failed and what the repair involves.",
+              "The goal is straightforward: find the fault, fix it properly, and leave the system running as it should. Looking for furnace replacement contractor near me usually means the system is already misbehaving, so note when the problem happens and what the display shows. Booking takes one call: describe what the system is doing and a local technician takes it from there."
+            ]
+          },
+          {
+            "heading": "Furnace Cleaning and Tune Up",
+            "items": [
+              "furnace tune up near me",
+              "furnace cleaning service",
+              "heating maintenance appointment",
+              "furnace inspection before winter",
+              "professional furnace maintenance cost",
+              "furnace cleaning scottsdale",
+              "furnace control board repair scottsdale",
+              "oil furnace repair scottsdale",
+              "furnace replacement cost call scottsdale",
+              "home heating tune-up scottsdale"
+            ],
+            "paragraphs": [
+              "Local technicians see furnace cleaning and tune up in Scottsdale homes of every age, from new builds to older properties on original equipment. With furnace cleaning service, a small fault can look like a big one, so testing matters before any part is swapped. A visit for heating maintenance appointment covers the checks that separate a wiring issue from a failed component. A technician can look at furnace inspection before winter and professional furnace maintenance cost in one visit and explain how the two are connected.",
+              "The goal is straightforward: find the fault, fix it properly, and leave the system running as it should. When furnace cleaning scottsdale is what you need, the first step is a proper look at the system rather than a guess at parts. Homeowners dealing with furnace control board repair scottsdale usually want a clear answer on what failed and what the repair involves. It is common to pair oil furnace repair scottsdale with furnace replacement cost call scottsdale, especially in older homes where several parts age together.",
+              "Booking takes one call: describe what the system is doing and a local technician takes it from there. For home heating tune-up scottsdale, the technician checks the obvious causes first, then tests before replacing anything. Looking for furnace tune up near me usually means the system is already misbehaving, so note when the problem happens and what the display shows. Small faults left alone have a way of becoming bigger ones, so it is worth having the system looked at properly."
+            ]
+          }
+        ]
       },
       {
         "slug": "heat-pump-repair",
@@ -685,7 +1374,8 @@
         "entities_to_mention": [],
         "page_type": "leaf",
         "parent_category": "Heat Pump",
-        "supporting_keywords": []
+        "supporting_keywords": [],
+        "supporting_clusters": []
       }
     ],
     "existing_pages": [],
@@ -838,8 +1528,248 @@
       {
         "item": "Commercial HVAC Repair",
         "reason": "no_category"
+      },
+      {
+        "item": "thermostat replacement",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat repair",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat calibration",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "smart thermostat installation",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "programmable thermostat installation",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "nest thermostat installation",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "ecobee thermostat installation",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "honeywell thermostat replacement",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat wiring repair",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat installation cost",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "honeywell thermostat installer",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat compatibility inspection",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat calibration service",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "wi-fi thermostat installation",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "who replaces old thermostats",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "professional smart thermostat installation",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "who installs wifi thermostats",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "smart thermostat installation service",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "smart thermostat installation cost",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "professional nest thermostat installer",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "nest thermostat wiring service",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "nest thermostat installation cost",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "who installs ecobee thermostats",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "ecobee installation service cost",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "new thermostat wiring needed",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat temperature inaccurate technician",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "wifi thermostat replacement installer",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat wifi installation help",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "professional wifi thermostat setup",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "programmable thermostat installation service",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat schedule setup technician",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "digital thermostat replacement cost",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat wiring correction service",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat calibration or replacement",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat replacement service near me",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "replace manual thermostat with programmable",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "smart thermostat installer near me",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "nest thermostat installation near me",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "ecobee thermostat installation near me",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "ecobee thermostat wiring help professional",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "honeywell thermostat replacement near me",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "replace old honeywell thermostat service",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "honeywell wifi thermostat installation help",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat c wire installation service",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat wiring repair near me",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "hvac technician to wire thermostat",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat screen blank hvac repair",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat reading wrong temperature repair",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat says warmer than room",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat calibration service near me",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "smart thermostat offline hvac technician",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "replace manual thermostat with digital",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "programmable thermostat installer near me",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "installer to choose compatible thermostat",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "technician to fix thermostat installation",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "thermostat adjustment service near me",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "who can install my nest thermostat",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "blank thermostat display service near me",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "can a technician check thermostat compatibility",
+        "reason": "hub_supporting_cap"
+      },
+      {
+        "item": "can my thermostat be calibrated technician",
+        "reason": "hub_supporting_cap"
       }
     ],
-    "notes": "3 page(s) for Scottsdale HVAC, all volume-gated at 10/mo and all mapped to the CSV taxonomy's categories (no Mode 3 plan supplied — questions are the taxonomy's own problem-cluster phrases, entities are explicit [] unless Claude filled them); 0 already-built service(s) linked/recorded, never rebuilt. Build the main page NEW, then one page per entry in pages[], in volume order (sub-service pages nested under their parent page). A category gets its own page only when it has more than 3 child pages (category_page true); smaller categories are grouping only — their services hang directly under the main page and their supporting keywords are folded into the service pages (or the main page). No /areas/ URL is generated or linked by this plan."
+    "notes": "3 page(s) for Scottsdale HVAC, all volume-gated at 10/mo and all mapped to the CSV taxonomy's categories (no Mode 3 plan supplied — questions are the taxonomy's own problem-cluster phrases, entities are explicit [] unless Claude filled them); 0 already-built service(s) linked/recorded, never rebuilt. Build the main page NEW, then one page per entry in pages[], in volume order (sub-service pages nested under their parent page). A category gets its own page only when it has more than 3 child pages (category_page true); smaller categories are grouping only — their services hang directly under the main page and their supporting keywords are folded into the service pages of their category (a supporting category with no kept page folds into its taxonomy parent category's service page); only items with no matching service page sit on the main page, at most 24, overflow recorded in dropped[] as hub_supporting_cap. Each page also carries supporting_clusters[] — finished sections in the JSON: a professional heading, the terms it covers, and customer-facing paragraphs with every term woven in exactly once (measured non-primary terms included). Render heading + paragraphs verbatim; never template, hide, or list them. No /areas/ URL is generated or linked by this plan."
   }
 }
